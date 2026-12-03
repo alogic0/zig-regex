@@ -3,7 +3,7 @@
 Dependency-free regex library for Zig with Unicode support, captures, byte
 offsets, and explicit allocator ownership.
 
-Version **0.2.3** requires Zig **0.17.0**. The package exports one
+Version **0.2.4** requires Zig **0.17.1**. The package exports one
 module, `regex`, which has no package, C-library or IO dependencies. Generated
 Unicode data is included; normal builds do not download anything.
 
@@ -31,7 +31,7 @@ and releases the compiled pattern and match. The example prints `capture: 42`.
 
 ## Use
 
-Download the release's `zig-regex-0.2.3.tar.gz`, `SHA256SUMS` and
+Download the release's `zig-regex-0.2.4.tar.gz`, `SHA256SUMS` and
 `PACKAGE_INFO.txt` together. In the download directory, verify the archive:
 
 ```sh
@@ -42,12 +42,12 @@ Copy the archive to your project's `vendor/` directory, then run from your
 project root:
 
 ```sh
-zig fetch vendor/zig-regex-0.2.3.tar.gz
+zig fetch vendor/zig-regex-0.2.4.tar.gz
 ```
 
 Compare the printed hash with `PACKAGE_INFO.txt`, which also records the source
 revision. Add a `.regex` entry to `build.zig.zon` dependencies with
-`.url = "file:vendor/zig-regex-0.2.3.tar.gz"` and `.hash` set to that verified
+`.url = "file:vendor/zig-regex-0.2.4.tar.gz"` and `.hash` set to that verified
 hash. Use a filesystem path for the fetch command and a relative `file:` URL in
 the dependency manifest. Commit the archive and manifest together.
 For a local checkout next to your project, add this entry to the existing
@@ -119,7 +119,7 @@ and workload limits. See [DESIGN.md](DESIGN.md) for ownership and compatibility.
 
 ## Check
 
-Use the exact Zig 0.17.0 compiler pinned in [`.zigversion`](.zigversion).
+Use the exact Zig 0.17.1 compiler pinned in [`.zigversion`](.zigversion).
 Older Zig releases are unsupported.
 
 ```sh
@@ -142,7 +142,7 @@ zero on success. Compilation alone does not establish target runtime support.
 dependency and is not required to compile or use the library.
 The isolated package caller checks that users need no private source imports.
 
-The qualification targets are Linux x86_64 and freestanding Wasm on Zig 0.17.0.
+The qualification targets are Linux x86_64 and freestanding Wasm on Zig 0.17.1.
 Other native platforms and compiler versions remain unqualified.
 See [NOTICE](NOTICE) for
 source provenance. Code uses [MIT](LICENSE); generated Unicode data uses
@@ -159,6 +159,6 @@ with empty caches before retaining distribution artifacts.
 
 Release tooling uses a pinned, vendored copy of `zig-package-version` under
 [tools/vendor/zig-package-version](tools/vendor/zig-package-version/UPSTREAM).
-It requires Zig 0.17.0 and synchronizes the manifest and README versions through
+It requires Zig 0.17.1 and synchronizes the manifest and README versions through
 [versions.zon](versions.zon). See [version management](RELEASING.md#version-management)
 for the commands. Regex consumers do not compile this tool.

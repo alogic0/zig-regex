@@ -89,7 +89,7 @@ Set `regex_dist` to your chosen output directory if using a separate one.
 The checker copies the package fixture into a temporary directory, replaces
 its path dependency with the vendored archive URL and hash, and runs Debug
 and ReleaseSafe with separate empty caches. CI runs this check with the pinned
-Zig 0.17.0 compiler. It exercises dependency fetching and the published
+Zig 0.17.1 compiler. It exercises dependency fetching and the published
 module boundary without access to a sibling source checkout.
 
 ## Share

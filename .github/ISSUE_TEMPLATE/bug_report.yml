@@ -12,7 +12,7 @@ body:
     attributes:
       label: Zig version, target and optimization mode
       description: Include the output of zig version, the OS/CPU, and Debug or ReleaseSafe.
-      placeholder: Zig 0.17.0, Linux x86_64, Debug
+      placeholder: Zig 0.17.1, Linux x86_64, Debug
     validations:
       required: true
   - type: textarea

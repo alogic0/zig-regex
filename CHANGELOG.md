@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.2.4 — 2026-12-03
+
+- Build the library, Wasm target, package caller and version helper with Zig 0.17.1.
+
 ## 0.2.3 — 2026-11-16
 
 - Read bounded local UTF-8 context for word and start-half-boundary assertions,

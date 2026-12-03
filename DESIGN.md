@@ -84,9 +84,9 @@ must preserve a recorded data revision and compare generated behavior.
 
 Release version synchronization is a development dependency: an unmodified
 `zig-package-version` snapshot under `tools/vendor`, pinned by revision and
-SHA-256 receipts. The wrapper runs with Zig 0.17.0; `versions.zon` owns this
+SHA-256 receipts. The wrapper runs with Zig 0.17.1; `versions.zon` owns this
 repository's file and marker choices. It checks release metadata without
-joining the regex module's build graph. Both use the pinned Zig 0.17.0 compiler.
+joining the regex module's build graph. Both use the pinned Zig 0.17.1 compiler.
 Archive preparation rejects mismatched current versions, and setter acceptance
 tests run only in disposable directories.
 
